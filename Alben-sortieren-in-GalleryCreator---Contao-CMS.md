@@ -14,7 +14,7 @@ Auch kannst du die Bilder nach Dateinamen oder Datum sortieren. Klicke danach au
 ![Bilder individuell sortieren](https://github.com/markocupic/gallery_creator/blob/master/docs/images/bilder_sortieren_2.jpg)
 
 
-Damit nun die gemachte Sortierung in Frontend auch ihre Wirkung erzielt, gehst du zum entsprechenden Inhaltselement und machst die nötigen Einstellungen. 
+Damit nun die gemachte Sortierung in Frontend auch ihre Wirkung erzielt, gehst du zum entsprechenden GalleryCreator Inhaltselement und machst die nötigen Einstellungen. 
 
 ![Bilder individuell sortieren](https://github.com/markocupic/gallery_creator/blob/master/docs/images/bilder_sortieren_3.jpg)
 
