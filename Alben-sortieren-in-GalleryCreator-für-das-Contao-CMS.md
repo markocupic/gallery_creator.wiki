@@ -12,4 +12,4 @@ Damit nun die gemachte Sortierung in Frontend auch ihre Wirkung erzielt, gehst d
 ![Bilder individuell sortieren](https://github.com/markocupic/gallery_creator/blob/master/docs/images/bilder_sortieren_3.jpg)
 Falls die Bilder wie in den Albumeinstellungen gewollt, angezeigt werden sollen, wählst du unter "Sortierung der Bilder" die Option "sorting". Mit ASC und DESC gibst du an, ob die Bilder aufsteigend oder absteigend wiedergegeben werden sollen.
 
-Natürlich kannst du die Bilder hier nach anderen Kriterien anzeigen lassen. Die vorher gemachte Sortierung in den Albumeinstellungen hat dann aber keine Wirkung. 
+Natürlich kannst du die Bilder auch nach anderen Kriterien sortiert im Frontend wiedergeben lassen. Die vorher gemachte Sortierung in den Albumeinstellungen verliert dabei aber ihre Wirkung. 
