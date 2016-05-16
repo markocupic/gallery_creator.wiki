@@ -77,3 +77,10 @@ Damit nach dem Aufrufen des Install-Tools in tl_gallery_creator pictures ein neu
 
 
 `
+
+Im Template kommen Sie nun über folgenden Aufruf an die Information heran:
+`
+
+      <div class="camera-model"><?= $Picture['cameraModel'] ?></div>
+
+`
