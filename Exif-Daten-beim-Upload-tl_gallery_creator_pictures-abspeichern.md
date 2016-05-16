@@ -65,7 +65,7 @@ Damit nach dem Aufrufen des Install-Tools in tl_gallery_creator pictures ein neu
 `
 
 
-
+        <?php
         $GLOBALS['TL_DCA']['tl_gallery_creator_pictures']['fields']['cameraModel'] = array(
             'label'            => &$GLOBALS['TL_LANG']['tl_gallery_creator_pictures']['cameraModel'],
             'exclude'          => true,
