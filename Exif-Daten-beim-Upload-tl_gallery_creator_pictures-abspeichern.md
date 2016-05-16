@@ -9,14 +9,16 @@ my_gallery_creator
       GalleryCreatorHooks.php
 
 In die config.php schreiben Sie folgenden Code, um den Hook zu aktivieren.
+
 `
-     
      <?php
-     $GLOBALS['TL_HOOKS']['galleryCreatorImagePostInsert'][] = array('MCupic\GalleryCreator\GalleryCreatorHooks',    'postInsert');
-
+     $GLOBALS['TL_HOOKS']['galleryCreatorImagePostInsert'][] = array('MCupic\GalleryCreator\GalleryCreatorHooks', 'postInsert');
 
 `
+
     
+
+
 
 
 In die GalleryCreatorHooks.php kommt folgender Code:
