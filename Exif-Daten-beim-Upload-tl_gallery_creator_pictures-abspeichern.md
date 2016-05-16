@@ -1,5 +1,5 @@
 `
-    <?php
+
     namespace MCupic\GalleryCreator;
     
     
@@ -28,4 +28,5 @@
                 }
             }
         }
-    }`
+    }
+`
