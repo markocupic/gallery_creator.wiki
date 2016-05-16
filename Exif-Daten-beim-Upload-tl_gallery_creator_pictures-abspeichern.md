@@ -1,4 +1,4 @@
-## Feld anlegen in tl_gallery_creator_pictures
+#### Feld anlegen in tl_gallery_creator_pictures
 Legen Sie ein in system/modules ein neues Verzeichnis an z.B. my_gallery_creator. Darin packen Sie folgende Verzeichnisstruktur:
 my_gallery_creator
    dca
@@ -60,7 +60,7 @@ In die GalleryCreatorHooks.php kommt folgender Code:
     }
 `
 
-Damit nach dem Aufrufen des Install-Tools in tl_gallery_creator pictures ein neues Feld generiert wird, schreiben Sie folgenden Code in die tl_gallery_creator_pictures.php:
+Damit **nach dem Aufrufen des Install-Tools** in tl_gallery_creator pictures ein neues Feld generiert wird, schreiben Sie folgenden Code in die tl_gallery_creator_pictures.php:
 
 `
 
