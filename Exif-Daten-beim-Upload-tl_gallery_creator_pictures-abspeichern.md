@@ -1,29 +1,30 @@
-``namespace MCupic\GalleryCreator;
-
-
-class GalleryCreatorHooks
-{
-
-    /**
-     * galleryCreatorImagePostInsert-Hook
-     * Store Exif data in tl_gallery_creator_pictures
-     * @param $id
-     */
-    public function postInsert($id)
+`<?php
+    namespace MCupic\GalleryCreator;
+    
+    
+    class GalleryCreatorHooks
     {
-        $objPicture = \GalleryCreatorPicturesModel::findByPk($id);
-        if ($objPicture !== null)
+    
+        /**
+         * galleryCreatorImagePostInsert-Hook
+         * Store Exif data in tl_gallery_creator_pictures
+         * @param $id
+         */
+        public function postInsert($id)
         {
-            $objFile = \FilesModel::findByUuid($objPicture->uuid);
-            if ($objFile !== null)
+            $objPicture = \GalleryCreatorPicturesModel::findByPk($id);
+            if ($objPicture !== null)
             {
-                if (is_file(TL_ROOT . '/' . $objFile->path))
+                $objFile = \FilesModel::findByUuid($objPicture->uuid);
+                if ($objFile !== null)
                 {
-                    $arrExif = exif_read_data(TL_ROOT . '/' . $objFile->path);
-                    $objPicture->cameraModel = $arrExif["MODEL"];
-                    $objPicture->save();
+                    if (is_file(TL_ROOT . '/' . $objFile->path))
+                    {
+                        $arrExif = exif_read_data(TL_ROOT . '/' . $objFile->path);
+                        $objPicture->cameraModel = $arrExif["MODEL"];
+                        $objPicture->save();
+                    }
                 }
             }
         }
-    }
-}``
+    }`
