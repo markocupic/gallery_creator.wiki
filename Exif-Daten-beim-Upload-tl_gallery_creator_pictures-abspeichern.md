@@ -1,4 +1,5 @@
-#### Feld anlegen in tl_gallery_creator_pictures
+
+#### Anlegen der Verzeichnisstruktur
 Legen Sie ein in system/modules ein neues Verzeichnis an z.B. my_gallery_creator. Darin packen Sie folgende Verzeichnisstruktur:
 my_gallery_creator
    dca
@@ -8,6 +9,7 @@ my_gallery_creator
    classes
       GalleryCreatorHooks.php
 
+#### config.php
 In die config.php schreiben Sie folgenden Code, um den Hook zu aktivieren.
 
 `
@@ -23,7 +25,7 @@ In die config.php schreiben Sie folgenden Code, um den Hook zu aktivieren.
 
 
 
-
+#### Die Hook-Klasse anlegen
 In die GalleryCreatorHooks.php kommt folgender Code:
 
 `
@@ -59,7 +61,7 @@ In die GalleryCreatorHooks.php kommt folgender Code:
         }
     }
 `
-
+####Neues Feld in der Tabelle tl_gallery_creator anlegen
 Damit **nach dem Aufrufen des Install-Tools** in tl_gallery_creator pictures ein neues Feld generiert wird, schreiben Sie folgenden Code in die tl_gallery_creator_pictures.php:
 
 `
@@ -77,7 +79,10 @@ Damit **nach dem Aufrufen des Install-Tools** in tl_gallery_creator pictures ein
 
 
 `
+####Autoload Creator laufen lassen
+Damit die neu angelegte Klasse vom Contao System auch gefunden wird muss im BE noch der Autolaod Creator für das neu angelegte Modul durchlaufen werden.
 
+####Aufruf des neuen Inhalts im Template
 Im Template kommen Sie nun über folgenden Aufruf an die Information heran:
 `
 
