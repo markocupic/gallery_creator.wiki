@@ -59,3 +59,21 @@ In die GalleryCreatorHooks.php kommt folgender Code:
         }
     }
 `
+
+Damit nach dem Aufrufen des Install-Tools in tl_gallery_creator pictures ein neues Feld generiert wird, schreiben Sie folgenden Code in die tl_gallery_creator_pictures.php:
+
+`
+
+
+
+        $GLOBALS['TL_DCA']['tl_gallery_creator_pictures']['fields']['cameraModel'] = array(
+            'label'            => &$GLOBALS['TL_LANG']['tl_gallery_creator_pictures']['cameraModel'],
+            'exclude'          => true,
+            'inputType'        => 'text',
+            'eval'             => array('tl_class' => 'clr'),
+            'sql'              => "varchar(64) NOT NULL default ''",
+        );
+
+
+
+`
