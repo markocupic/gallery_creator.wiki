@@ -81,7 +81,7 @@ Damit **nach dem Aufrufen des Install-Tools** in tl_gallery_creator pictures ein
 
 `
 ####Autoload Creator laufen lassen
-Damit die neu angelegte Klasse vom Contao System auch gefunden wird muss im BE noch der Autolaod Creator für das neu angelegte Modul durchlaufen werden.
+Damit die neu angelegte Klasse vom Contao System auch gefunden wird, muss im BE noch der Autolaod Creator für das neu angelegte Modul durchlaufen werden.
 
 ####Aufruf des neuen Inhalts im Template
 Im Template kommen Sie nun über folgenden Aufruf an die Information heran:
