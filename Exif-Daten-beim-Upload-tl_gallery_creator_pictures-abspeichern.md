@@ -1,5 +1,4 @@
-``
-namespace MCupic\GalleryCreator;
+``namespace MCupic\GalleryCreator;
 
 
 class GalleryCreatorHooks
@@ -27,5 +26,4 @@ class GalleryCreatorHooks
             }
         }
     }
-}
-``
+}``
