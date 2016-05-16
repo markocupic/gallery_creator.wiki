@@ -17,7 +17,7 @@ In die config.php schreiben Sie folgenden Code, um den Hook zu aktivieren.
 
 
      <?php
-     $GLOBALS['TL_HOOKS']['galleryCreatorImagePostInsert'][] = array('MCupic\GalleryCreator\GalleryCreatorHooks', 'postInsert');
+     $GLOBALS['TL_HOOKS']['galleryCreatorImagePostInsert'][] = array('GalleryCreator\GalleryCreatorHooks', 'postInsert');
 
 
 `
