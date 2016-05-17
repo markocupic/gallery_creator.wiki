@@ -86,6 +86,10 @@ Damit **nach dem Aufrufen des Install-Tools** in tl_gallery_creator pictures ein
 
 
 `
+
+####Sprachdateien
+In das languages Verzeichnis legen Sie die gewünschten Sprachpakete
+
 ####Autoload Creator laufen lassen
 Damit die neu angelegte Klasse vom Contao System auch gefunden wird, muss im BE noch der Autolaod Creator für das neu angelegte Modul durchlaufen werden.
 
@@ -96,3 +100,4 @@ Im Template kommen Sie nun über folgenden Aufruf an die Information heran:
       <div class="camera-model"><?= $Picture['cameraModel'] ?></div>
 
 `
+
