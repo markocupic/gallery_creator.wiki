@@ -1,4 +1,4 @@
-Mit dem galleryCreatorImagePostInsert kann benutzerspezifische Funktionalität beim Upload eines jeden Bildes zum gallery_creator Modul hinzugefügt werden. Im folgenden Beispiel wird gezeigt, wie Exif-Bildinformation mittels Hook in die Datenbank gespeichert werden kann. Dazu legen Sie ein kleines Modul an, erstellen ein weiteres Feld in tl_gallery_creator_pictures und legen die Hook-Klasse an.
+Mit dem galleryCreatorImagePostInsert kann benutzerspezifische Funktionalität beim Upload eines jeden Bildes zum gallery_creator Modul hinzugefügt werden. Im folgenden Beispiel wird gezeigt, wie Exif-Bildinformation mittels Hook in die Datenbank gespeichert werden kann. Dazu legen Sie ein kleines Modul an, erstellen ein weiteres Feld in tl_gallery_creator_pictures und legen die Hook-Klasse an. Falls Sie das Beispiel direkt herunterladen möchten, hier geht es zum [Download](https://github.com/markocupic/gallery_creator_post_insert_hook.git).
 
 #### Anlegen der Verzeichnisstruktur
 Legen Sie ein in system/modules ein neues Verzeichnis an z.B. x_gallery_creator. Darin packen Sie folgende Verzeichnisstruktur:
