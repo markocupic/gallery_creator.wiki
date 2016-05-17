@@ -1,14 +1,8 @@
 Mit dem galleryCreatorImagePostInsert kann benutzerspezifische Funktionalität beim Upload eines jeden Bildes zum gallery_creator Modul hinzugefügt werden. Im folgenden Beispiel wird gezeigt, wie Exif-Bildinformation mittels Hook in die Datenbank gespeichert werden kann. Dazu legen Sie ein kleines Modul an, erstellen ein weiteres Feld in tl_gallery_creator_pictures und legen die Hook-Klasse an.
 
 #### Anlegen der Verzeichnisstruktur
-Legen Sie ein in system/modules ein neues Verzeichnis an z.B. my_gallery_creator. Darin packen Sie folgende Verzeichnisstruktur:
-my_gallery_creator
-   dca
-      tl_gallery_creator_pictures.php
-   config
-      config.php
-   classes
-      GalleryCreatorHooks.php
+Legen Sie ein in system/modules ein neues Verzeichnis an z.B. x_gallery_creator. Darin packen Sie folgende Verzeichnisstruktur:
+
 
 #### config.php
 In die config.php schreiben Sie folgenden Code, um den Hook zu aktivieren.
