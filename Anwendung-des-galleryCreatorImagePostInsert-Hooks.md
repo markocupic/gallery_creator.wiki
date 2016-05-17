@@ -31,36 +31,42 @@ In die GalleryCreatorHooks.php kommt folgender Code:
 
 `
 
-    <?php    
-    namespace MCupic\GalleryCreator;
-    
-    
-    class GalleryCreatorHooks
-    {
-    
-        /**
-         * galleryCreatorImagePostInsert-Hook
-         * Store Exif data in tl_gallery_creator_pictures
-         * @param $id
-         */
-        public function postInsert($id)
+            
+        <?php
+        namespace MCupic\GalleryCreator;
+        
+        
+        class GalleryCreatorHooks
         {
-            $objPicture = \GalleryCreatorPicturesModel::findByPk($id);
-            if ($objPicture !== null)
+        
+            /**
+             * galleryCreatorImagePostInsert-Hook
+             * Save camera-model from exif-image-data to tl_gallery_creator_pictures.cameraModel
+             * Store Exif data in tl_gallery_creator_pictures
+             * @param $id
+             */
+            public function postInsert($id)
             {
-                $objFile = \FilesModel::findByUuid($objPicture->uuid);
-                if ($objFile !== null)
+                $objPicture = \GalleryCreatorPicturesModel::findByPk($id);
+                if ($objPicture !== null)
                 {
-                    if (is_file(TL_ROOT . '/' . $objFile->path))
+                    $objFile = \FilesModel::findByUuid($objPicture->uuid);
+                    if ($objFile !== null)
                     {
-                        $arrExif = exif_read_data(TL_ROOT . '/' . $objFile->path);
-                        $objPicture->cameraModel = $arrExif["MODEL"];
-                        $objPicture->save();
+                        if (is_file(TL_ROOT . '/' . $objFile->path))
+                        {
+                            $arrExif = exif_read_data(TL_ROOT . '/' . $objFile->path);
+                            // Save camera-model from exif-image-data to tl_gallery_creator_pictures.cameraModel
+                            $objPicture->cameraModel = $arrExif["Model"];
+                            $objPicture->save();
+                        }
                     }
                 }
             }
         }
-    }
+        
+        
+        
 `
 ####Neues Feld in der Tabelle tl_gallery_creator anlegen
 Damit **nach dem Aufrufen des Install-Tools** in tl_gallery_creator pictures ein neues Feld generiert wird, schreiben Sie folgenden Code in die tl_gallery_creator_pictures.php:
