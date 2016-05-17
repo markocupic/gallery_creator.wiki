@@ -4,7 +4,7 @@ Mit dem galleryCreatorImagePostInsert kann benutzerspezifische Funktionalität b
 Legen Sie ein in system/modules ein neues Verzeichnis an z.B. gallery_creator_post_insert_hook. Darin packen Sie folgende Verzeichnisstruktur:
 
 
-![Verzeichnisstruktur](https://github.com/markocupic/gallery_creator/blob/master/docs/images/ordnerstruktur_imagePostInsert-Hook.jpg)
+![Verzeichnisstruktur](https://github.com/markocupic/gallery_creator_post_insert_hook/blob/master/docs/images/dateistruktur.jpg)
 
 ***
 
